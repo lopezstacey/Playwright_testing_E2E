@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Notas App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Gestor Empresarial de Notas</h1>
+
+  <div class="formulario">
+    <input type="text" id="titulo" placeholder="Título">
+
+    <textarea id="texto" placeholder="Texto"></textarea>
+
+    <select id="color">
+      <option value="lightblue">Azul</option>
+      <option value="lightgreen">Verde</option>
+      <option value="lightpink">Rosado</option>
+    </select>
+
+    <select id="icono">
+      <option value="📝">📝</option>
+      <option value="⭐">⭐</option>
+      <option value="🔥">🔥</option>
+    </select>
+
+    <button id="guardar" type="button">Guardar Nota</button>
+  </div>
+
+  <div id="notas"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
